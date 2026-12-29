@@ -46,3 +46,52 @@ print(type(dict1))
 set1 = {1,2,3,4}
 print(set1)
 print(type(set1))
+
+#Indexing on Data Types
+# String
+str1 = "Python"
+print(str1)
+print(str1[0])
+print(str1[1])
+print(str1[2])
+print(str1[3])
+print(str1[4])
+print(str1[5])
+
+# List
+l1 = [2,4,6,8]
+print(l1)
+print(l1[2])
+
+
+# Nested list
+l2 = [1,2,3, [22,33,44], 4]
+print(l2)
+print(l2[3][1])   # [3] - gets the nested list and [1] - indexing inside the nested list.
+
+# Tuple
+t1 = (10, 20, "hello", 30)
+print(t1)
+print(t1[2])
+
+# Dictionary
+D1 = {"name" : "siddhi", "age" : 22}
+print(D1)
+print(D1["age"])   # to print the required output write the specified key(Dictonary = key : value pair)
+
+# Nested Dictionary
+d2 = {
+    "name" : "nidhi",
+    "age" : 27,
+    "fruit" : ["banana", "kiwi"],
+    "activities" : {
+        "location" : "panvel",
+        "hobbies" : ["singing", "drawing", "dancing"]
+    }
+}
+print(d2)
+print(d2["fruit"])
+print(d2["fruit"][1])
+print(d2["activities"])
+print(d2["activities"]["location"])
+print(d2["activities"]["hobbies"][2])
